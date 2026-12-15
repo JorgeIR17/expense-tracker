@@ -1,0 +1,11 @@
+{
+  "name": "Expense Tracker — Frontend",
+  "entryPoints": ["src"],
+  "entryPointStrategy": "expand",
+  "exclude": ["**/*.test.ts"],
+  "tsconfig": "tsconfig.json",
+  "out": "docs-api",
+  "readme": "none",
+  "excludePrivate": true,
+  "githubPages": false
+}

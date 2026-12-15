@@ -1,0 +1,20 @@
+# Entorno
+.env
+
+# Java / Maven
+backend/target/
+*.class
+*.jar
+
+# Node
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# IDEs y sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log
+frontend/docs-api/
